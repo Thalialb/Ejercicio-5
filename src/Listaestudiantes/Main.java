@@ -14,6 +14,7 @@ public class Main {
     	
         
         try {
+        	System.out.println("Prueba 2");
         	Scanner sc = new Scanner(System.in);
             ArrayList<String> estudiantes = new ArrayList<>();
             String nombre;
